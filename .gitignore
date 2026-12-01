@@ -1,0 +1,34 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Editors and OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Generated output (schematics, previews, reports)
+# README images live in docs/images/ instead.
+output/
+*.litematic
+*.schem
+*.schematic
+*.nbt
+
+# Minecraft game files. Never commit textures or game assets.
+textures/
+assets/
+resourcepacks/
+*.jar
+*.mcmeta

@@ -1,0 +1,9 @@
+# <type>: <short summary>
+#
+# Types: feat, fix, docs, test, refactor, chore
+# Body (optional): what changed and why.
+#
+# Keep the trailer below when Claude wrote or changed code in this commit.
+# Delete it for commits that are only your own work (screenshots, wording).
+
+Co-authored-by: Claude <noreply@anthropic.com>
